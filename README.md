@@ -50,7 +50,7 @@ pip install uv
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/<handle>/personaquant_backend.git
+git clone https://github.com/yashjagtap28/PersonaQuant_Backend
 cd personaquant_backend
 ```
 
